@@ -1,0 +1,21 @@
+<svg width="905" height="530" viewBox="0 0 905 530" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M78.5 0H793.5C805.65 0 815.5 9.85904 815.5 22.0208V500.472C815.5 512.634 805.65 522.493 793.5 522.493H78.5C66.3497 522.493 56.5 512.634 56.5 500.472V22.0208C56.5 9.85904 66.3497 0 78.5 0Z" fill="#CAD1E1"/>
+<path d="M78.5 2.00195H793.5C804.546 2.00195 813.5 10.9647 813.5 22.0208V500.472C813.5 511.528 804.546 520.491 793.5 520.491H78.5C67.4543 520.491 58.5 511.528 58.5 500.472V22.0208C58.5 10.9647 67.4543 2.00195 78.5 2.00195Z" fill="black"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M905 521.993L901.029 524.112C893.788 527.978 885.707 530 877.5 530H-4.5C-12.707 530 -20.7879 527.978 -28.0294 524.112L-32 521.993L-32 510.982C-32 508.771 -30.2091 506.979 -28 506.979H901C903.209 506.979 905 508.771 905 510.982V521.993V521.993Z" fill="#CAD1E1"/>
+<path d="M-28 508.98H901C902.105 508.98 903 509.877 903 510.982V519.991H-30V510.982C-30 509.877 -29.1046 508.98 -28 508.98Z" fill="black"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M369.5 506.979H504V507.479C504 513.007 499.523 517.488 494 517.488H379.5C373.977 517.488 369.5 513.007 369.5 507.479V506.979Z" fill="#CAD1E1"/>
+<g clip-path="url(#clip0_0_7073)">
+<rect x="76" y="31.5298" width="720" height="450.425" fill="#F6F7FA"/>
+<path d="M444 232.53L429 252.53L440.4 267.73L434 272.53C427.24 263.53 416 248.53 416 248.53L392 280.53H480L444 232.53Z" fill="#CAD1E1"/>
+<rect x="76" y="31.5298" width="720" height="450.425" fill="url(#pattern0_0_7073)"/>
+</g>
+<defs>
+<pattern id="pattern0_0_7073" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_0_7073" transform="matrix(0.0625 0 0 0.0999057 0 -0.299245)"/>
+</pattern>
+<clipPath id="clip0_0_7073">
+<rect width="720" height="450.425" fill="white" transform="translate(76 31.5298)"/>
+</clipPath>
+<image id="image0_0_7073" width="16" height="16" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGOfPtRkwAAABVJREFUOBFjYBgFoyEwGgKjIQAJAQAEEAABvmNTIgAAAABJRU5ErkJggg=="/>
+</defs>
+</svg>

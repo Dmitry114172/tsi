@@ -1,0 +1,162 @@
+{
+    "data": [
+        {
+            "id": 7,
+            "documentId": "e6x6nt9mhalmu8dfe5opf8jq",
+            "title": "Создаем сайты, которые превращают посетителей в клиентов",
+            "descr": "Лендинг для акции или многостраничный сайт для сложного продукта — не важно. Мы создаем Web-продукты, которые решают задачи.",
+            "createdAt": "2026-01-04T18:45:57.881Z",
+            "updatedAt": "2026-01-14T17:35:57.433Z",
+            "publishedAt": "2026-01-14T17:35:57.457Z",
+            "backgraund_img": {
+                "id": 31,
+                "documentId": "u4e1k1r20k6e044bpafj7a3g",
+                "name": "hero-back.webp",
+                "alternativeText": null,
+                "caption": null,
+                "width": 1335,
+                "height": 805,
+                "formats": {
+                    "large": {
+                        "ext": ".webp",
+                        "url": "/uploads/large_hero_back_85b965d306.webp",
+                        "hash": "large_hero_back_85b965d306",
+                        "mime": "image/webp",
+                        "name": "large_hero-back.webp",
+                        "path": null,
+                        "size": 58.26,
+                        "width": 1000,
+                        "height": 603,
+                        "sizeInBytes": 58258
+                    },
+                    "small": {
+                        "ext": ".webp",
+                        "url": "/uploads/small_hero_back_85b965d306.webp",
+                        "hash": "small_hero_back_85b965d306",
+                        "mime": "image/webp",
+                        "name": "small_hero-back.webp",
+                        "path": null,
+                        "size": 10.45,
+                        "width": 500,
+                        "height": 301,
+                        "sizeInBytes": 10454
+                    },
+                    "medium": {
+                        "ext": ".webp",
+                        "url": "/uploads/medium_hero_back_85b965d306.webp",
+                        "hash": "medium_hero_back_85b965d306",
+                        "mime": "image/webp",
+                        "name": "medium_hero-back.webp",
+                        "path": null,
+                        "size": 31.26,
+                        "width": 750,
+                        "height": 452,
+                        "sizeInBytes": 31264
+                    },
+                    "thumbnail": {
+                        "ext": ".webp",
+                        "url": "/uploads/thumbnail_hero_back_85b965d306.webp",
+                        "hash": "thumbnail_hero_back_85b965d306",
+                        "mime": "image/webp",
+                        "name": "thumbnail_hero-back.webp",
+                        "path": null,
+                        "size": 1.66,
+                        "width": 245,
+                        "height": 148,
+                        "sizeInBytes": 1662
+                    }
+                },
+                "hash": "hero_back_85b965d306",
+                "ext": ".webp",
+                "mime": "image/webp",
+                "size": 43.99,
+                "url": "/uploads/hero_back_85b965d306.webp",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2026-01-04T18:47:48.344Z",
+                "updatedAt": "2026-01-04T18:47:48.344Z",
+                "publishedAt": "2026-01-04T18:47:48.345Z"
+            },
+            "hero_img": {
+                "id": 39,
+                "documentId": "fk4mphefu8qn5phss20vxygs",
+                "name": "SiteProjecting-no-bg-preview.png",
+                "alternativeText": null,
+                "caption": null,
+                "width": 1280,
+                "height": 1280,
+                "formats": {
+                    "large": {
+                        "ext": ".png",
+                        "url": "/uploads/large_Site_Projecting_no_bg_preview_e9695aa358.png",
+                        "hash": "large_Site_Projecting_no_bg_preview_e9695aa358",
+                        "mime": "image/png",
+                        "name": "large_SiteProjecting-no-bg-preview.png",
+                        "path": null,
+                        "size": 365.09,
+                        "width": 1000,
+                        "height": 1000,
+                        "sizeInBytes": 365092
+                    },
+                    "small": {
+                        "ext": ".png",
+                        "url": "/uploads/small_Site_Projecting_no_bg_preview_e9695aa358.png",
+                        "hash": "small_Site_Projecting_no_bg_preview_e9695aa358",
+                        "mime": "image/png",
+                        "name": "small_SiteProjecting-no-bg-preview.png",
+                        "path": null,
+                        "size": 124.75,
+                        "width": 500,
+                        "height": 500,
+                        "sizeInBytes": 124747
+                    },
+                    "medium": {
+                        "ext": ".png",
+                        "url": "/uploads/medium_Site_Projecting_no_bg_preview_e9695aa358.png",
+                        "hash": "medium_Site_Projecting_no_bg_preview_e9695aa358",
+                        "mime": "image/png",
+                        "name": "medium_SiteProjecting-no-bg-preview.png",
+                        "path": null,
+                        "size": 228.64,
+                        "width": 750,
+                        "height": 750,
+                        "sizeInBytes": 228635
+                    },
+                    "thumbnail": {
+                        "ext": ".png",
+                        "url": "/uploads/thumbnail_Site_Projecting_no_bg_preview_e9695aa358.png",
+                        "hash": "thumbnail_Site_Projecting_no_bg_preview_e9695aa358",
+                        "mime": "image/png",
+                        "name": "thumbnail_SiteProjecting-no-bg-preview.png",
+                        "path": null,
+                        "size": 27.94,
+                        "width": 156,
+                        "height": 156,
+                        "sizeInBytes": 27941
+                    }
+                },
+                "hash": "Site_Projecting_no_bg_preview_e9695aa358",
+                "ext": ".png",
+                "mime": "image/png",
+                "size": 111.22,
+                "url": "/uploads/Site_Projecting_no_bg_preview_e9695aa358.png",
+                "previewUrl": null,
+                "provider": "local",
+                "provider_metadata": null,
+                "createdAt": "2026-01-14T17:35:52.574Z",
+                "updatedAt": "2026-01-14T17:35:52.574Z",
+                "publishedAt": "2026-01-14T17:35:52.575Z"
+            },
+            "hero_icons": []
+        }
+    ],
+    "meta": {
+        "pagination": {
+            "page": 1,
+            "pageSize": 25,
+            "pageCount": 1,
+            "total": 1
+        }
+    }
+}

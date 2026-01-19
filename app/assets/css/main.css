@@ -1,0 +1,200 @@
+@font-face {
+  font-family: "Averta Cyrillic Regular";
+  font-style: normal;
+  font-weight: 400;
+  src: local("Averta Cyrillic Regular"),
+    url("/fonts/AvertaCyrillicRegular.woff2") format("woff2"),
+    url("/fonts/AvertaCyrillicRegular.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Averta Cyrillic SemiBold";
+  font-style: normal;
+  font-weight: 600;
+  src: local("Averta Cyrillic SemiBold"),
+    url("/fonts/AvertaCyrillicSemiBold.woff2") format("woff2"),
+    url("/fonts/AvertaCyrillicSemiBold.woff") format("woff");
+}
+@font-face {
+  font-family: "WildRune";
+  font-style: normal;
+  font-weight: 600;
+  src: local("WildRune"),
+    url("/fonts/WildRune.woff") format("woff"),
+
+}
+@font-face {
+  font-family: "Montserrat-Regular";
+  font-style: normal;
+  font-weight: 600;
+  src: local("WildRune"),
+    url("/fonts/Montserrat-Regular.woff") format("woff"),
+
+}
+@font-face {
+  font-family: "Montserrat-Bold";
+  font-style: normal;
+  font-weight: 600;
+  src: local("WildRune"),
+    url("/fonts/Montserrat-Bold.woff") format("woff"),
+
+}
+
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  font-family: 'Averta Cyrillic Regular', sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  outline: 0;
+}
+
+:root {
+  --color-black: #333333;
+  --color-white: #ffffff;
+  --color-btn: #02A653;
+  --color-btn-active: #02572c;
+  --color-btn-hover: #3980FF;
+  --color-btn-dis: #c9f7e0;
+  --svg: #F12D2D;
+}
+
+.list-reset {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.btn-reset {
+  margin: 0;
+  padding: 0;
+  outline: none;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.flex {
+  display: flex;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 1770px;
+  padding: 0 15px;
+}
+
+.img {
+  max-width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5 {
+  margin: 0;
+  padding: 0;
+}
+
+.heading {
+  font-family: 'Averta Cyrillic SemiBold', sans-serif;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 59px;
+  color: var(--color-black);
+}
+
+.description {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  color: var(--color-black);
+}
+
+.stop-scroll {
+  overflow: hidden;
+}
+
+.btn {
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+ 
+}
+
+
+.btn:after {
+  margin-left: -30px;
+  content: " ";
+  width: 30px;
+  height: 300px;
+  background: #fff;
+  -webkit-animation-delay: 50ms;
+  animation-delay: 50ms;
+  position: absolute;
+  left: -40px;
+  top: -100px;
+  animation-timing-function: ease-in-out;
+  transition: all .1s;
+  -webkit-animation-name: slideme;
+  animation-name: slideme;
+  -webkit-animation-duration: 3.5s;
+  animation-duration: 3.5s;
+  -webkit-animation-iteration-count: infinite;
+  animation-iteration-count: infinite;
+  transform: rotate(45deg);
+
+}
+
+
+
+@-webkit-keyframes slideme {
+  0% {
+    left: -30px;
+    margin-left: 0
+  }
+
+  30% {
+    left: 110%;
+    margin-left: 80px
+  }
+
+  100% {
+    left: 110%;
+    margin-left: 80px
+  }
+}
+
+@keyframes slideme {
+  0% {
+    left: -30px;
+    margin-left: 0
+  }
+
+  30% {
+    left: 110%;
+    margin-left: 80px
+  }
+
+  100% {
+    left: 110%;
+    margin-left: 80px
+  }
+}

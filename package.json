@@ -1,0 +1,31 @@
+{
+  "name": "wslp-nuxt",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "concurrently -n \"Nuxt,Express,Strapi\" -c \"green,blue,yellow\" \"npm run dev:nuxt\" \"npm run dev:express\" \"npm run dev:strapi\"",
+    "dev:nuxt": "nuxt dev",
+    "dev:strapi": "cd strapi && npm run develop",
+    "dev:express": "cd express && npm run dev",
+    "dev:express:prod": "cd express && npm start",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "test": "cd express && npm test"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.11.3",
+    "express": "^5.2.1",
+    "nuxt": "^4.1.3",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.22",
+    "vue-router": "^4.5.1",
+    "xss": "^1.0.15"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.2",
+    "concurrently": "^9.0.1"
+  }
+}
+
